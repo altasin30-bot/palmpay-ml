@@ -34,6 +34,14 @@ Test: 120 palms not used in training. Enroll with the average of 10 session 1 im
 ## How to run
 
 1. Download the Tongji ROI images from the official page and put them in Google Drive (folders `session1` and `session2`).
-2. Open `practice/PalmPay_Palm_Vein_Model.ipynb` in Google Colab with a GPU.
+2. Open notebooks/PalmPay_Palm_Vein_Model.ipynb in Google Colab with a GPU.
 3. Set `DATA_DIR` in Step 1 and run the cells from top to bottom.
 4. The last cell saves `palm_embed.onnx` and `palm_model_config.json`.
+## Files
+
+| File | What it is |
+|---|---|
+| notebooks/PalmPay_Palm_Vein_Model.ipynb | Main training notebook (outputs included) |
+| notebooks/step01_cosine_similarity.ipynb | Early step: cosine similarity |
+| notebooks/step03_image_to_vector.ipynb | Early step: baseline image to 128 numbers |
+| notebooks/step04_embed_endpoint.ipynb | Early step: Flask endpoint for image upload |
